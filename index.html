@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%2338b6ec' fill-opacity='.2'/><circle cx='50' cy='50' r='30' fill='%2338b6ec'/></svg>" />
+    <title>EarType</title>
+    <script>
+      // тема до загрузки стилей и скриптов — чтобы тёмное оформление не мигало светлым
+      ;(function () {
+        var s = {}
+        try {
+          s = JSON.parse(localStorage.getItem('naslukh.settings') || '{}') || {}
+        } catch (e) {}
+        var t = s.theme === 'light' || s.theme === 'dark' ? s.theme : window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-theme', t)
+        document.documentElement.setAttribute('data-accent', s.accent || 'sky')
+      })()
+    </script>
+    <meta name="description" content="EarType — learn English by ear: the video stops after every line and you type it. / Английский на слух: видео останавливается после каждой фразы, вы её печатаете." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@400;500&family=Nunito:wght@400;500;600;700;800&family=Oswald:wght@500;600&family=Quicksand:wght@500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/index-BDu7AONN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bk15twDH.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
