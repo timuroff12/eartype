@@ -1,0 +1,1 @@
+var e=e=>e.groups.flatMap(e=>e.words),t=e=>e.replace(/[\u00A0\u2000-\u200A\u202F\t\r\n]/g,` `).replace(/[^\u0020-\u007E\u00A1-\u017F\u0400-\u045F\u0490\u0491\u2010-\u2026\u2032\u2116\u20AC\u2122]/g,``),n=e=>t(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`);export{t as n,n as r,e as t};

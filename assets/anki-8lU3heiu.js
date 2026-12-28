@@ -1,0 +1,3 @@
+import{t as e}from"./doc-BcbZLxzP.js";function t(t){let n=e=>e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`),r=e=>`"`+e.replace(/\s*\n\s*/g,` `).replace(/"/g,`""`)+`"`;return[`#separator:Semicolon`,`#html:true`,`#tags column:3`,...e(t).map(e=>{let t=e.ctx.map(e=>e.hit?`<b>${n(e.t)}</b>`:n(e.t)).join(``);return[[`<b>${n(e.word)}</b>`,t].filter(Boolean).join(`<br><br>`),[`<b>${n(e.tr)}</b>`,n(e.note),n(e.ru),e.src&&`<small>${n(e.src)}</small>`].filter(Boolean).join(`<br><br>`),`EarType::`+e.level].map(r).join(`;`)})].join(`
+`)+`
+`}export{t as wordsAnki};
